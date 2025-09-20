@@ -4,7 +4,7 @@ This is a static website project built using **HTML**, **CSS**, and **Bootstrap 
 
 ## 🌐 Live Preview
 
-*(If deployed, add your GitHub Pages or Netlify link here)*
+https://manmath-kar.github.io/Nasha-Mukt-Bharat-Abhiyan-Pages/
 
 ## 📁 Folder Structure
 
